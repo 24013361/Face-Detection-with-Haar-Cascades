@@ -1,6 +1,6 @@
 # Face Detection using Haar Cascades with OpenCV and Matplotlib
-# Name : KAMESH RR
-# Reg no : 212223230095
+# Name : DEEPAK KUMAR V
+# Reg no : 212224240029
 
 ## Aim
 
